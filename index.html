@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palacio Spa - Unwind & Find Inner Peace</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ============ HEADER ============ -->
+    <header>
+      <nav>
+        <div class="logo">PALACIO</div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <button class="cta-button" onclick="openBookingModal()">
+          Book Now
+        </button>
+      </nav>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Unwind. Find Inner Peace.</h1>
+        <p>Experience luxurious spa treatments</p>
+        <div class="hero-buttons">
+          <button class="btn-primary" onclick="openBookingModal()">
+            Book a Treatment
+          </button>
+          <button
+            class="btn-secondary"
+            onclick="
+              document
+                .getElementById('about')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about">
+      <div class="section-title scroll-fade">
+        <h2>Welcome to Palacio Spa</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-text scroll-fade">
+          <h3>Your Sanctuary for Wellness</h3>
+          <p>
+            At Palacio Spa, we believe that true beauty comes from within. Our
+            expert therapists combine traditional healing techniques with modern
+            wellness practices to create an unforgettable experience.
+          </p>
+          <p>
+            Our spa is designed to be your personal retreat from the hustle and
+            bustle of daily life. Every treatment is customized to meet your
+            unique needs and preferences.
+          </p>
+          <p>
+            From soothing massages to rejuvenating facials, we offer a complete
+            range of services to help you achieve your wellness goals.
+          </p>
+        </div>
+        <div class="about-image scroll-fade">
+          <img
+            src="https://www.casapilot.com/cfle/images/opengraph/content-media/Casapilot_Pool_Vakantiehuis_Wellness22_d8a72899db.jpg"
+            alt="Spa pool"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES SECTION ============ -->
+    <section class="facilities" id="facilities">
+      <div class="section-title scroll-fade">
+        <h2>Explore Our Spa Facilities</h2>
+      </div>
+
+      <div class="facilities-slider">
+        <div class="facilities-container" id="facilitiesContainer">
+          <div class="facility-slide">
+            <img
+              src="https://www.hotel-aichinger.at/fileadmin/_processed_/f/4/csm_ruha_eich_web039_01_319945223a.jpg"
+              alt="Sauna"
+            />
+            <div class="facility-info">
+              <h3>Sauna Rooms</h3>
+              <p>
+                Traditional and modern sauna experiences designed to detoxify
+                and invigorate your body.
+              </p>
+            </div>
+          </div>
+
+          <div class="facility-slide">
+            <img
+              src="https://www.pradoresort.com/wp-content/uploads/2022/09/prado_luxury_hotel_spa_shower_room-scaled.jpg"
+              alt="Steam Room"
+            />
+            <div class="facility-info">
+              <h3>Steam Room</h3>
+              <p>
+                Relax in our luxurious steam room with aromatherapy infusions
+                and jet therapies.
+              </p>
+            </div>
+          </div>
+
+          <div class="facility-slide">
+            <img
+              src="https://laresidenciatarifa.com/wp-content/uploads/2026/02/spa-tarifa-la-residencia-relajacion-cadiz-vacaciones_11zon.webp"
+              alt="Indoor Pool"
+            />
+            <div class="facility-info">
+              <h3>Indoor Heated Pool</h3>
+              <p>
+                Swim and unwind in our temperature-controlled heated pool with
+                therapeutic jets.
+              </p>
+            </div>
+          </div>
+
+          <div class="facility-slide">
+            <img
+              src="https://spaseekers.imgix.net/m/0/dsc08534-edit.jpg?ixlib=gatsbyHook-2.1.3&fit=min&auto=format&w=850&h=680"
+              alt="Relaxation Area"
+            />
+            <div class="facility-info">
+              <h3>Relaxation Lounge</h3>
+              <p>
+                Unwind in our serene lounges with comfortable seating and
+                calming music throughout.
+              </p>
+            </div>
+          </div>
+
+          <div class="facility-slide">
+            <img
+              src="https://www.hotel-oswald.de/de/photos/teebar-sitzmoeglichkeiten-hotel-oswald__335934_467__1920.jpg"
+              alt="Wellness Bar"
+            />
+            <div class="facility-info">
+              <h3>Wellness Bar</h3>
+              <p>
+                Enjoy healthy refreshments, herbal teas, and smoothies
+                throughout your spa day.
+              </p>
+            </div>
+          </div>
+
+          <div class="facility-slide">
+            <img
+              src="https://imageio.forbes.com/specials-images/imageserve/67a9b306141bbbdb17424317/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"
+              alt="Treatment Rooms"
+            />
+            <div class="facility-info">
+              <h3>Treatment Rooms</h3>
+              <p>
+                Our private treatment rooms feature premium amenities and
+                tranquil atmospheres.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="facilities-nav">
+          <button class="facility-btn" onclick="previousFacility()">❮</button>
+          <button class="facility-btn" onclick="nextFacility()">❯</button>
+        </div>
+
+        <div class="facility-dots" id="facilityDots"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION ============ -->
+    <section class="services" id="services">
+      <div class="section-title scroll-fade">
+        <h2>Our Services & Amenities</h2>
+      </div>
+
+      <!-- General Admission Section -->
+      <div class="admission-info scroll-fade">
+        <div class="admission-card">
+          <h3>General Spa Access</h3>
+          <p>
+            Unlimited access to all facilities including sauna, steam room,
+            heated pool, and relaxation areas.
+          </p>
+          <div class="price">€35/day</div>
+        </div>
+        <div class="admission-card">
+          <h3>Full Day Package</h3>
+          <p>
+            Complete spa experience with facilities access and light wellness
+            refreshments included.
+          </p>
+          <div class="price">€60/day</div>
+        </div>
+        <div class="admission-card">
+          <h3>Evening Retreat</h3>
+          <p>
+            Access all facilities from 4 PM onwards with complimentary herbal
+            tea service.
+          </p>
+          <div class="price">€45/day</div>
+        </div>
+      </div>
+
+      <div
+        style="
+          text-align: center;
+          margin: var(--space-2xl) 0;
+          padding-top: var(--space-2xl);
+          border-top: 2px solid var(--ivory);
+        "
+      >
+        <p style="color: var(--warm-gray); font-style: italic">
+          Add any of our premium treatments to your spa day or select a package
+        </p>
+      </div>
+
+      <div class="filter-buttons scroll-fade">
+        <button class="filter-btn active" data-filter="all">
+          All Treatments
+        </button>
+        <button class="filter-btn" data-filter="massage">Massages</button>
+        <button class="filter-btn" data-filter="facial">Facials</button>
+        <button class="filter-btn" data-filter="package">Packages</button>
+      </div>
+
+      <div class="services-grid">
+        <!-- Massages -->
+        <div class="service-card scroll-fade" data-category="massage">
+          <div class="service-image">
+            <img
+              src="https://purespauk.com/cdn/shop/products/pure-spa-swedish-massage-60-min.png?v=1663686333&width=1024"
+              alt="Swedish Massage"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Massage</div>
+            <h3>Swedish Massage</h3>
+            <p>
+              Relax your muscles with our classic Swedish massage technique.
+              Perfect for relieving tension and promoting circulation.
+            </p>
+            <div class="service-footer">
+              <span class="price">€60</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card scroll-fade" data-category="massage">
+          <div class="service-image">
+            <img
+              src="https://www.espainternational.co.in/wp-content/uploads/2025/06/E-Spa-Hot-Stone-Massage-Image-2-www.espainternational.co_.in_.webp"
+              alt="Hot Stone Massage"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Massage</div>
+            <h3>Hot Stone Massage</h3>
+            <p>
+              Experience deep relaxation with warm basalt stones that melt away
+              tension and stress instantly.
+            </p>
+            <div class="service-footer">
+              <span class="price">€75</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card scroll-fade" data-category="massage">
+          <div class="service-image">
+            <img
+              src="https://mandalaibiza.es/wp-content/uploads/2024/02/deep-tissue_.jpg"
+              alt="Deep Tissue Massage"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Massage</div>
+            <h3>Deep Tissue Massage</h3>
+            <p>
+              Targeted pressure to release chronic muscle tension. Ideal for
+              athletes and active individuals.
+            </p>
+            <div class="service-footer">
+              <span class="price">€80</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Facials -->
+        <div class="service-card scroll-fade" data-category="facial">
+          <div class="service-image">
+            <img
+              src="https://catherineandcosalon.com/wp-content/uploads/2023/10/facial-treatment-in-spa-setting.jpg"
+              alt="Hydrating Facial"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Facial</div>
+            <h3>Hydrating Facial</h3>
+            <p>
+              Restore moisture and radiance to your skin with our luxurious
+              hydrating facial treatment.
+            </p>
+            <div class="service-footer">
+              <span class="price">€70</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card scroll-fade" data-category="facial">
+          <div class="service-image">
+            <img
+              src="https://static.spalopia.app/023fdefc-142f-5cc5-91d4-94a98dc69b2a/s3fs-public/rfh-spa-treatments/boho_wellness_12.jpg"
+              alt="Anti-Aging Facial"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Facial</div>
+            <h3>Anti-Aging Facial</h3>
+            <p>
+              Combat fine lines and wrinkles with our advanced anti-aging
+              treatment using premium serums.
+            </p>
+            <div class="service-footer">
+              <span class="price">€90</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Packages -->
+        <div class="service-card scroll-fade" data-category="package">
+          <div class="service-image">
+            <img
+              src="https://www.touchlife.de/wp-content/uploads/2020/10/touchlife-massageausbildung-wellness-behandler.jpg"
+              alt="Wellness Escape"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Package</div>
+            <h3>Wellness Escape</h3>
+            <p>
+              A 2-hour journey combining massage and facial for complete
+              rejuvenation.
+            </p>
+            <div class="service-footer">
+              <span class="price">€140</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card scroll-fade" data-category="package">
+          <div class="service-image">
+            <img
+              src="https://smg-production.s3.eu-central-1.amazonaws.com/store/room_pictures/images/000/024/731/default/9798fe691ff3482ac68da7276d1d3c041bc1221f.jpg"
+              alt="Couples Escape"
+            />
+          </div>
+          <div class="service-content">
+            <div class="service-category">Package</div>
+            <h3>Couples Escape</h3>
+            <p>
+              Enjoy synchronized treatments in our private couple's suite for
+              ultimate bonding.
+            </p>
+            <div class="service-footer">
+              <span class="price">€280</span>
+              <button class="cta-button" onclick="openBookingModal()">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS SECTION ============ -->
+    <section class="testimonials" id="testimonials">
+      <h2 class="scroll-fade">What Our Clients Say</h2>
+      <div class="testimonials-slider">
+        <div class="testimonials-container">
+          <div class="testimonial">
+            <div class="testimonial-text">
+              "The best massage experience I've ever had. The therapist was
+              incredibly skilled and attentive to my needs. I felt completely
+              relaxed and rejuvenated."
+            </div>
+            <div class="testimonial-author">Sofia Martinez</div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-text">
+              "Palacio Spa is my sanctuary. Every visit feels like a dream. The
+              ambiance, the treatments, the staff—everything is absolutely
+              perfect. Highly recommended!"
+            </div>
+            <div class="testimonial-author">Elena Rodriguez</div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-text">
+              "I came here stressed and left feeling like I could take on the
+              world. The facial was transformative and the whole experience was
+              luxurious and calming."
+            </div>
+            <div class="testimonial-author">Maria Garcia</div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial-text">
+              "Worth every penny. The attention to detail and personalized
+              service sets Palacio Spa apart. I'm already booking my next
+              appointment!"
+            </div>
+            <div class="testimonial-author">Carmen Lopez</div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button class="slider-btn" onclick="previousTestimonial()">❮</button>
+        <button class="slider-btn" onclick="nextTestimonial()">❯</button>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING MODAL ============ -->
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <button class="close-btn" onclick="closeBookingModal()">&times;</button>
+        <div class="success-message" id="successMessage">
+          ✓ Booking confirmed! We'll contact you shortly to confirm your
+          appointment.
+        </div>
+        <h2 class="modal-title">Book Your Treatment</h2>
+
+        <form id="bookingForm" onsubmit="submitBooking(event)">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+            <div class="error-message" id="nameError">
+              Please enter both first and last name
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required />
+              <div class="error-message" id="emailError">
+                Please enter a valid email address
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <div class="phone-input-wrapper">
+                <select
+                  id="country"
+                  name="country"
+                  required
+                  onchange="updatePhoneFormat()"
+                  class="country-prefix"
+                >
+                  <option value="">-- Select --</option>
+                  <option value="ES" selected>🇪🇸 +34</option>
+                  <option value="FR">🇫🇷 +33</option>
+                  <option value="DE">🇩🇪 +49</option>
+                  <option value="IT">🇮🇹 +39</option>
+                  <option value="PT">🇵🇹 +351</option>
+                  <option value="GB">🇬🇧 +44</option>
+                  <option value="US">🇺🇸 +1</option>
+                  <option value="CA">🇨🇦 +1</option>
+                  <option value="MX">🇲🇽 +52</option>
+                  <option value="BR">🇧🇷 +55</option>
+                </select>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  placeholder="6XX XXX XXX"
+                  class="phone-input"
+                />
+              </div>
+              <div class="error-message" id="phoneError">
+                Please enter a valid phone number
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="admission">Select Spa Admission *</label>
+            <select
+              id="admission"
+              name="admission"
+              required
+              onchange="updatePrice()"
+            >
+              <option value="">-- Choose your admission --</option>
+              <option value="general">General Spa Access - €35/day</option>
+              <option value="full-day">Full Day Package - €60/day</option>
+              <option value="evening">Evening Retreat - €45/day</option>
+              <optgroup label="Premium Packages">
+                <option value="wellness">Wellness Escape (2-hr) - €140</option>
+                <option value="couples">Couples Escape (2-hr) - €280</option>
+              </optgroup>
+            </select>
+            <div class="error-message" id="admissionError">
+              Please select an admission option
+            </div>
+          </div>
+
+          <div
+            style="
+              text-align: center;
+              margin: var(--space-lg) 0;
+              padding: var(--space-lg) 0;
+              border-top: 1px solid var(--ivory);
+              border-bottom: 1px solid var(--ivory);
+            "
+          >
+            <p
+              style="
+                color: var(--warm-gray);
+                font-size: 0.9rem;
+                font-style: italic;
+              "
+            >
+              Optional: Add a premium treatment to your visit
+            </p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="treatment">Add Premium Treatment (Optional)</label>
+              <select id="treatment" name="treatment" onchange="updatePrice()">
+                <option value="">-- No additional treatment --</option>
+                <optgroup label="Massages">
+                  <option value="swedish-massage">Swedish Massage - €60</option>
+                  <option value="hot-stone">Hot Stone Massage - €75</option>
+                  <option value="deep-tissue">Deep Tissue Massage - €80</option>
+                </optgroup>
+                <optgroup label="Facials">
+                  <option value="hydrating-facial">
+                    Hydrating Facial - €70
+                  </option>
+                  <option value="anti-aging">Anti-Aging Facial - €90</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="duration">Treatment Duration (if selected)</label>
+              <select id="duration" name="duration" onchange="updatePrice()">
+                <option value="">-- Select duration --</option>
+                <option value="30">30 minutes</option>
+                <option value="60">60 minutes</option>
+                <option value="90">90 minutes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" required />
+              <div class="error-message" id="dateError">
+                Please select a date
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <input type="time" id="time" name="time" required />
+              <div class="error-message" id="timeError">
+                Please select a time
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Additional Notes (Optional)</label>
+            <textarea
+              id="notes"
+              name="notes"
+              placeholder="Any special requests or health concerns we should know about?"
+            ></textarea>
+          </div>
+
+          <div class="price-display">
+            <div class="price-label">Estimated Price</div>
+            <div id="priceDisplay" class="price-amount">€0</div>
+          </div>
+
+          <div class="modal-buttons">
+            <button
+              type="button"
+              class="btn-cancel"
+              onclick="closeBookingModal()"
+            >
+              Cancel
+            </button>
+            <button type="submit" class="btn-submit">Confirm Booking</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="contact">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>PALACIO SPA</h4>
+          <p>Your sanctuary for wellness and relaxation</p>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p><strong>Phone:</strong> +34 912 34 56 78</p>
+          <p><strong>Email:</strong> serenidad@barcelonaspa.com</p>
+          <p>
+            <strong>Address:</strong> 123 Carrer de la Serenidad, Barcelona
+            08019
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Hours</h4>
+          <p>Monday - Friday: 10:00 AM - 9:00 PM</p>
+          <p>Saturday: 10:00 AM - 10:00 PM</p>
+          <p>Sunday: 10:00 AM - 8:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2024 Palacio Spa. All rights reserved. Designed with care for
+          your wellness.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
